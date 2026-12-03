@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Registration</title>
+</head>
+
+<body>
+    <header>
+        <h1>College Fest 2026</h1>
+        <p>Welcome to our annual college fest! Join us for fun, creativity and exciting activities</p>
+    </header>
+
+    <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Event</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#registration">Registration</a>
+      </nav>
+
+      <main>
+        <section id="home">
+        <h2>Welcome to College Fest</h2>
+        <p>Celebrate talent, creativity and enthusiasm at College Fest 2026.</p>
+
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30"
+                 alt="College event" width="400">
+        </section>
+
+        <section id="about">
+            <h2>About Event</h2>
+            <p>College Fest is an exciting event where students can participate
+            in different activities and showcase their talents.</p>
+
+    <h3>Activities included in the program:</h3>
+    <ul>
+        <li>Singing</li>
+        <li>Dancing</li>
+        <li>Writing</li>
+        <li>Debate</li>
+    </ul>
+    </section>
+    
+ <section id="schedule">
+            <h2>Event Schedule</h2>
+
+            <table border="1" cellpadding="10">
+                <tr>
+                    <th>Event Name</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Venue</th>
+                </tr>
+
+                <tr>
+                    <td>Singing</td>
+                    <td>20-09-2026</td>
+                    <td>10 AM</td>
+                    <td>Auditorium</td>
+                </tr>
+
+                <tr>
+                    <td>Dancing</td>
+                    <td>20-09-2026</td>
+                    <td>11 AM</td>
+                    <td>Auditorium</td>
+                </tr>
+
+                <tr>
+                    <td>Writing</td>
+                    <td>20-09-2026</td>
+                    <td>12 AM</td>
+                    <td>Auditorium</td>
+                </tr>
+
+                <tr>
+                    <td>Debate</td>
+                    <td>20-09-2026</td>
+                    <td>1 PM</td>
+                    <td>Auditorium</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="registration">
+            <h2>Registration Form</h2>
+
+            <form>
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+                <br><br>
+
+                <label>Gender:</label>
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <input type="radio" name="gender" value="Other"> Other
+                <br><br>
+
+                <label for="course">Course/Department:</label>
+                <select id="course" name="course">
+                    <option>B.Tech Data Science</option>
+                    <option>B.Tech AI</option>
+                    <option>B.Tech Cyber</option>
+                    <option>B.Tech Core</option>
+                </select>
+                <br><br>
+
+                <label for="event">Event Selection:</label>
+                <select id="event" name="event">
+                    <option>Singing</option>
+                    <option>Dancing</option>
+                    <option>Writing</option>
+                    <option>Debate</option>
+                </select>
+                <br><br>
+
+                <label for="message">Message/Comments:</label>
+                <br>
+                <textarea id="message" name="message" rows="4" cols="30"></textarea>
+                <br><br>
+
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 College Fest. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
